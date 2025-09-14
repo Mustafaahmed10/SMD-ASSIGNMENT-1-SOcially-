@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_call">Voice call</string>
+    <string name="video_call">Video call</string>
+    <string name="internshala">internshala</string>
+    <string name="hello">Hello</string>
+    <string name="camera_description">Camera</string>
+    <string name="message_hint">Message…</string>
+    <string name="gallery_description">Gallery</string>
+    <string name="mic_description">Microphone</string>
+</resources>
+

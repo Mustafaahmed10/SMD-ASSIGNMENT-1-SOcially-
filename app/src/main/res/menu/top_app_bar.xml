@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/add_photo"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/add_photo"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/messages"
+        android:icon="@android:drawable/ic_dialog_email"
+        android:title="Messages"
+        app:showAsAction="always" />
+</menu>
+
